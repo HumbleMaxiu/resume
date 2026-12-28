@@ -1,0 +1,21 @@
+{
+  "name": "resume",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "lesson:02:tool": "node --experimental-strip-types lessons/02-langchain-core/tool-demo.mts",
+    "lesson:02": "node --experimental-strip-types lessons/02-langchain-core/demo.mts",
+    "lesson:02:live": "node --experimental-strip-types lessons/02-langchain-core/demo.mts --live",
+    "test": "node --experimental-strip-types --test lessons/*/*.test.mts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@langchain/core": "^1.2.1",
+    "@langchain/openai": "^1.5.3",
+    "langchain": "^1.5.2",
+    "zod": "^4.4.3"
+  }
+}
